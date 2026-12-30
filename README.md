@@ -1,8 +1,8 @@
 # newtons-per-coulomb
 
-An interactive single-player Unity game built around electric fields and electrostatic forces.
+An interactive single-player Unity game built around electric fields and electrostatic forces. (Built for 1080p resolution)
 
-## Playable Demo
+## Play
 - **Download:** [Newtons per Coulomb on itch.io](https://aabatterygames.itch.io/newtons-per-coulomb)
 
 ## Overview
